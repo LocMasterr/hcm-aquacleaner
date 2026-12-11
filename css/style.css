@@ -1349,3 +1349,77 @@ footer {
   .canal-scene[data-stage="3"] .canal-trash { opacity: 0; }
   .part-card.is-playing .part-visual { box-shadow: inset 0 0 0 3px #328dd0; }
 }
+
+
+/* WEEK 7 FEATURED EVIDENCE CARD */
+.evidence-card-wide {
+  grid-column: 1 / -1;
+}
+.evidence-media-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 14px 14px 0;
+  background: #f3f7fc;
+}
+.evidence-video-tile {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #0a2042;
+  aspect-ratio: 3 / 4;
+  max-height: 430px;
+  width: 100%;
+}
+.evidence-video-tile video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #0a2042;
+}
+.media-badge {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(6, 28, 62, 0.84);
+  color: #fff;
+  font-size: 0.74rem;
+  font-weight: 700;
+  pointer-events: none;
+}
+.evidence-portrait {
+  border-radius: 10px;
+  aspect-ratio: 3 / 4;
+  max-height: 430px;
+}
+.evidence-portrait img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+.evidence-body {
+  padding: 18px 20px;
+}
+.evidence-body h3 {
+  margin: 8px 0 6px;
+}
+.evidence-body p {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+@media (max-width: 720px) {
+  .evidence-media-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    padding: 12px 12px 0;
+  }
+  .evidence-video-tile {
+    grid-column: 1 / -1;
+    aspect-ratio: 4 / 5;
+    max-height: 420px;
+  }
+}
